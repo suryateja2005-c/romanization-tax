@@ -34,7 +34,7 @@ Figures: `figures/fig1_accuracy.png`, `figures/fig2_inflation_quartiles.png`. Al
 README.md
 REPORT.pdf                      # the written report (add after you export it)
 notebooks/
-  romanization_tax_v3_FULL.ipynb   # full pipeline, reproduces everything
+  romanization_tax_v2_FULL.ipynb   # full pipeline, reproduces everything
   romanization_tax_v3_QUICK_executed.ipynb   # the executed notebook that added te_roman2 (with outputs)
 dataset/
   variants.csv, variants.jsonl     # every problem in every form (exact data evaluated)
